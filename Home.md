@@ -1,4 +1,4 @@
-# **Bienvenido ..........**
+# **Bienvenido ...**
 
 Acaba de ingresar a la wiki de Ecovi donde contara con diferentes tipos de servicios que le seran de gran utilidad.
 
