@@ -13,12 +13,11 @@ Estudiante de Ingenieria de Sistemas de la Pontificia Universidad Javeriana que 
 
 Estudiante de octavo semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana de Bogota, miembro de la clase de servicios web.
 
+### 3. Pablo Veintemilla Ramirez
 
+![WhatsApp Image 2019-07-22 at 8 47 40 AM](https://user-images.githubusercontent.com/36902427/61639044-50909000-ac60-11e9-93cd-54ee00765a40.jpeg)
 
-
-
-
-
+Estudiante de ingeniería de sistemas, noveno semestre con énfasis en construcción de software
 
 
 
