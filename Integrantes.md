@@ -9,7 +9,7 @@ Estudiante de Ingenieria de Sistemas de la Pontificia Universidad Javeriana que 
 
 ### 2. Jonathan Esteban Molina Castañeda
 
-Estudiante de octavo semestre de ingeniería de sistemas
+Estudiante de octavo semestre de ingeniería de sistemas de la Pontificia Universidad Javeriana de Bogota, miembro de la clase de servicios web.
 
 
 
