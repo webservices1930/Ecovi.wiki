@@ -1,6 +1,8 @@
 # Integrantes
 
-## 1. Jairo Combita Reyes
+### 1. Jairo Combita Reyes
+
+
 
 
 
