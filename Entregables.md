@@ -1,4 +1,6 @@
 * # Diagrama de casos de uso
+
+![CASOS DE USO (1)](https://user-images.githubusercontent.com/36902427/62846809-72e26000-bc98-11e9-96bc-88db885037bd.png)
 * # Diagrama de Clases
 * # Diagrama de Componentes
 * # Diagrama de Despliegue
