@@ -7,6 +7,8 @@
 
 * # Diagrama de Componentes
 
+![ecovi-ComponentsDiagram](https://user-images.githubusercontent.com/36902427/62911532-569efb80-bd4a-11e9-8d02-f368302c3c29.png)
+
 * # Diagrama de Despliegue
 * # Diagrama de Mockups
 ![New Mockup 2 copy](https://user-images.githubusercontent.com/36902427/62846964-47ac4080-bc99-11e9-8eaf-e3317be6df78.png)
