@@ -2,7 +2,11 @@
 
 ![CASOS DE USO (1)](https://user-images.githubusercontent.com/36902427/62846809-72e26000-bc98-11e9-96bc-88db885037bd.png)
 * # Diagrama de Clases
+
+![ecovi-ClassDiagram](https://user-images.githubusercontent.com/36902427/62911470-19d30480-bd4a-11e9-927f-5ccacc0d7fee.png)
+
 * # Diagrama de Componentes
+
 * # Diagrama de Despliegue
 * # Diagrama de Mockups
 ![New Mockup 2 copy](https://user-images.githubusercontent.com/36902427/62846964-47ac4080-bc99-11e9-8eaf-e3317be6df78.png)
